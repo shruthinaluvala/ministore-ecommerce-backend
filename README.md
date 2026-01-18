@@ -40,8 +40,7 @@ backend-ecommerce/
 ---
 
 ## ⚙️ How to Run the Project
-
-### 1️⃣ Compile the program
+1️⃣ Compile the program
 ```bash
 g++ ecommerce.cpp -o ecommerce
 2️⃣ Run the executable
